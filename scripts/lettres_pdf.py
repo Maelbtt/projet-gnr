@@ -29,8 +29,9 @@ def main():
     threading.Thread(target=serveur.serve_forever, daemon=True).start()
     with sync_playwright() as p:
         nav = p.chromium.launch()
-        page = nav.new_page()
         for l, rub in lettres:
+            # page neuve à chaque lettre : un simple changement d'ancre ne recharge pas l'article
+            page = nav.new_page()
             md = DOCS / l["fichier"]
             pdf = md.with_suffix(".pdf")
             page.goto(f"http://127.0.0.1:{port}/{rub}.html#{md.stem}")
@@ -39,6 +40,7 @@ def main():
             page.emulate_media(media="print")
             page.pdf(path=str(pdf), format="A4", print_background=True, prefer_css_page_size=True)
             print("PDF :", pdf.relative_to(DOCS.parent))
+            page.close()
         nav.close()
     serveur.shutdown()
 
