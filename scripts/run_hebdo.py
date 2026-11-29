@@ -8,6 +8,7 @@ Deux commandes, lancées depuis la racine du projet :
   2) Chaque vendredi soir :
      py -3.13 scripts\\run_hebdo.py semaine <cours.csv> <indice_secteurs.csv> [dividendes=dividendes.csv] [poids=nouveaux_poids.csv]
      py -3.13 scripts\\run_hebdo.py indice <cours.csv> <indice_secteurs.csv>   (page Indice seule, aussi faite par lancer et semaine)
+     py -3.13 scripts\\run_hebdo.py corriger_base <cours.csv>   (niveau de l'indice manquant le jour du lancement)
 
   - cours.csv : export LSEG long (une ligne par RIC et par date), cours de clôture quotidiens EN USD
     de toutes les valeurs de l'indice + l'indice .SPGNRUN. Même formule que pour l'optimiseur :
@@ -92,10 +93,30 @@ def lire_dividendes(chemin):
 
 
 def cours_complets(chemin):
-    c = lire_cours_lseg(chemin).ffill()  # jour férié local : on garde le dernier cours
-    if INDICE not in c.columns:
+    brut = lire_cours_lseg(chemin)
+    if INDICE not in brut.columns:
         raise SystemExit(f"L'indice {INDICE} manque dans {chemin}.")
-    return c
+    # Le dernier niveau de l'indice doit être publié : LSEG le met parfois en ligne après l'export,
+    # et le recopier depuis la veille fausserait toute la performance relative.
+    if pd.isna(brut[INDICE].iloc[-1]):
+        d = brut.index[-1].date()
+        raise SystemExit(f"Niveau de {INDICE} vide le {d} dans {chemin} : refais l'export plus tard.")
+    return brut.ffill()  # jour férié local : on garde le dernier cours
+
+
+def corriger_base_indice(f_cours):
+    """Remplace le niveau de l'indice de la date de lancement par celui de l'export (cas d'un niveau manquant au lancement)."""
+    pos, hist = lire_etat()
+    brut = lire_cours_lseg(f_cours)
+    d0 = hist.date.iloc[0]
+    if d0 not in brut.index or pd.isna(brut.loc[d0, INDICE]):
+        raise SystemExit(f"Pas de niveau de {INDICE} le {d0.date()} dans {f_cours}.")
+    ancien, nouveau = hist.niveau_indice.iloc[0], float(brut.loc[d0, INDICE])
+    if len(hist) > 1:
+        raise SystemExit("La correction ne vaut que juste après le lancement (une seule date dans l'historique).")
+    hist.loc[0, "niveau_indice"] = nouveau
+    ecrire_etat(pos.actions.drop("CASH_USD", errors="ignore"), float(pos.actions.get("CASH_USD", 0.0)), hist)
+    print(f"Base de l'indice du {d0.date()} : {ancien:.2f} remplacé par {nouveau:.2f}.")
 
 
 # ------------------------------------------------------------------ état
@@ -351,6 +372,9 @@ if __name__ == "__main__":
         d = c.index[-1]
         maj_page_indice(i, poids_indice_a(i, c, d), d)
         print(f"Page Indice mise à jour au {d.date()}.")
+        sys.exit(0)
+    if len(sys.argv) >= 3 and sys.argv[1] == "corriger_base":
+        corriger_base_indice(sys.argv[2])
         sys.exit(0)
     if len(sys.argv) < 2 or sys.argv[1] not in ("lancer", "semaine"):
         print(__doc__)
