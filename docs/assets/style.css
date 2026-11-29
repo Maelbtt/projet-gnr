@@ -269,3 +269,28 @@ body[data-rubrique="hebdo"] article.md table { font-size: .86rem; }
 body[data-rubrique="hebdo"] article.md table td:first-child { white-space: nowrap; }
 body[data-rubrique="hebdo"] article.md table td:nth-child(2) { white-space: nowrap; color: var(--text-muted); }
 body[data-rubrique="hebdo"] article.md h3 { color: var(--bordeaux); background: var(--surface-0); border-left: 4px solid var(--bordeaux); padding: 6px 12px; margin: 28px 0 8px; font-size: 1.05rem; }
+
+/* ---------- Lettre hebdo : style note de marché ---------- */
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+body[data-rubrique="hebdo"] article.md { --serif: "Source Serif 4", Cambria, Georgia, serif; }
+body[data-rubrique="hebdo"] article.md .lettre-couverture { background: none; color: inherit; padding: 0 0 10px; margin: 0 0 24px; border-bottom: 4px double var(--bordeaux); }
+body[data-rubrique="hebdo"] article.md .lettre-couverture p:first-child { font-family: var(--serif); font-size: 2.6rem; font-weight: 400; color: var(--bordeaux); letter-spacing: 0; line-height: 1.1; }
+body[data-rubrique="hebdo"] article.md .lettre-couverture h1 { color: var(--text-primary); font-size: 1rem; font-weight: 500; margin: 8px 0 2px; letter-spacing: 0; }
+body[data-rubrique="hebdo"] article.md .lettre-couverture p { color: var(--text-muted); font-size: .82rem; }
+body[data-rubrique="hebdo"] article.md .essentiel { border: 0; background: none; padding: 0; margin: 0 0 18px; }
+body[data-rubrique="hebdo"] article.md h2, body[data-rubrique="hebdo"] article.md .essentiel h2 { font-family: var(--serif); font-weight: 400; font-size: 1.45rem; color: var(--bordeaux); border: 0; padding: 0; margin: 1.8rem 0 .6rem; }
+body[data-rubrique="hebdo"] article.md .essentiel h2 { margin-top: 0; }
+body[data-rubrique="hebdo"] article.md h3 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.08rem; color: var(--text-primary); background: none; border: 0; padding: 0; margin: 20px 0 4px; }
+body[data-rubrique="hebdo"] article.md .chiffres-mois { border-top: 1.5px solid var(--text-primary); }
+body[data-rubrique="hebdo"] article.md .chiffres-mois > div { display: flex; flex-direction: column-reverse; }
+body[data-rubrique="hebdo"] article.md .chiffres-mois strong { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; }
+body[data-rubrique="hebdo"] article.md .legende { font-style: italic; }
+body[data-rubrique="hebdo"] article.md table th { border-bottom: 1.5px solid var(--text-primary); color: var(--text-primary); }
+body[data-rubrique="hebdo"] article.md table td:first-child { white-space: normal; }
+body[data-rubrique="hebdo"] article.md table strong { color: var(--text-primary); }
+body[data-rubrique="hebdo"] article.md .tag { background: none; border: 0; padding: 0; min-width: 0; font-size: .95em; }
+body[data-rubrique="hebdo"] article.md .tag.p { color: #2E7D32; }
+body[data-rubrique="hebdo"] article.md .tag.m { color: #B3261E; }
+body[data-rubrique="hebdo"] article.md .tag.z { color: var(--text-muted); }
