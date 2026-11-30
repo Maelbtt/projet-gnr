@@ -35,6 +35,16 @@
     .then((r) => { if (!r.ok) throw new Error(); return r.json(); })
     .then((p) => {
       const H0 = p.historique;
+      // un seul point (jour du lancement) : rien à tracer, on annonce le premier affichage
+      if (H0.length < 2) {
+        const v = lire(p.lancement); v.setDate(v.getDate() + 7);
+        const vl = document.getElementById("b-vl"), rel = document.getElementById("b-rel");
+        if (vl) vl.textContent = nf(p.vl);
+        if (rel) rel.textContent = pct(0);
+        const jour = `${v.getDate()} ${MOIS[v.getMonth()]}`;
+        zone.innerHTML = `<div class="placeholder">Portefeuille lancé le ${court(p.lancement)} à la clôture (base 100).<br>La courbe et les performances face à l'indice s'afficheront à partir du vendredi ${jour}, après la clôture.</div>`;
+        return;
+      }
       const fin = lire(H0[H0.length - 1][0]);
       const PERIODES = [["sem", "1 sem."], ["mois", "1 mois"], ["trim", "3 mois"], ["tout", "Depuis le lancement"]];
       const debutPeriode = (k) => {

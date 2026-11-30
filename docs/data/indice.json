@@ -1,22 +1,22 @@
 {
- "date": "2026-10-31",
+ "date": "2026-11-27",
  "indice": "S&P Global Natural Resources Index (Net TR, USD)",
  "nb_valeurs": 91,
  "plafond_secteur": 33.33,
  "secteurs": [
   {
    "nom": "Énergie",
-   "poids": 37.97,
+   "poids": 35.48,
    "n": 30
   },
   {
    "nom": "Agriculture",
-   "poids": 32.6,
+   "poids": 34.34,
    "n": 31
   },
   {
    "nom": "Métaux et mines",
-   "poids": 29.43,
+   "poids": 30.18,
    "n": 30
   }
  ],
@@ -24,131 +24,131 @@
   {
    "secteur": "Énergie",
    "nom": "Pétrolières intégrées",
-   "poids": 26.79,
+   "poids": 25.14,
    "n": 13,
    "valeurs": [
     {
      "nom": "Shell",
-     "poids": 5.64
+     "poids": 5.38
     },
     {
      "nom": "ExxonMobil",
-     "poids": 5.44
+     "poids": 5.03
     },
     {
      "nom": "TotalEnergies",
-     "poids": 3.72
+     "poids": 3.63
     },
     {
      "nom": "Chevron",
-     "poids": 3.1
+     "poids": 3.02
     },
     {
      "nom": "BP",
-     "poids": 2.46
+     "poids": 2.28
     },
     {
      "nom": "Suncor",
-     "poids": 1.76
+     "poids": 1.57
     },
     {
      "nom": "Eni",
-     "poids": 1.13
+     "poids": 1.08
     },
     {
      "nom": "Cenovus Energy",
-     "poids": 0.83
-    },
-    {
-     "nom": "Equinor",
-     "poids": 0.77
-    },
-    {
-     "nom": "Petrobras",
-     "poids": 0.77
+     "poids": 0.75
     },
     {
      "nom": "Repsol",
-     "poids": 0.71
+     "poids": 0.68
+    },
+    {
+     "nom": "Equinor",
+     "poids": 0.66
+    },
+    {
+     "nom": "Petrobras",
+     "poids": 0.63
     },
     {
      "nom": "Imperial Oil",
-     "poids": 0.39
+     "poids": 0.36
     },
     {
      "nom": "Ecopetrol",
-     "poids": 0.08
+     "poids": 0.07
     }
    ]
   },
   {
    "secteur": "Énergie",
    "nom": "Exploration-production",
-   "poids": 6.67,
+   "poids": 6.2,
    "n": 9,
    "valeurs": [
     {
      "nom": "Canadian Natural Resources",
-     "poids": 2.18
+     "poids": 1.96
     },
     {
      "nom": "ConocoPhillips",
-     "poids": 1.32
+     "poids": 1.27
     },
     {
      "nom": "Woodside Energy",
-     "poids": 0.83
+     "poids": 0.8
     },
     {
      "nom": "EOG Resources",
-     "poids": 0.62
+     "poids": 0.6
     },
     {
      "nom": "INPEX",
-     "poids": 0.44
+     "poids": 0.39
     },
     {
      "nom": "Devon Energy",
-     "poids": 0.42
+     "poids": 0.37
     },
     {
      "nom": "Occidental Petroleum",
-     "poids": 0.33
+     "poids": 0.3
     },
     {
      "nom": "Diamondback Energy",
-     "poids": 0.29
+     "poids": 0.27
     },
     {
      "nom": "EQT",
-     "poids": 0.24
+     "poids": 0.25
     }
    ]
   },
   {
    "secteur": "Énergie",
    "nom": "Raffinage",
-   "poids": 2.53,
+   "poids": 2.27,
    "n": 3,
    "valeurs": [
     {
      "nom": "Marathon Petroleum",
-     "poids": 0.91
+     "poids": 0.79
     },
     {
      "nom": "Valero Energy",
-     "poids": 0.83
+     "poids": 0.74
     },
     {
      "nom": "Phillips 66",
-     "poids": 0.79
+     "poids": 0.73
     }
    ]
   },
   {
    "secteur": "Énergie",
    "nom": "Services pétroliers",
-   "poids": 1.34,
+   "poids": 1.31,
    "n": 4,
    "valeurs": [
     {
@@ -157,163 +157,163 @@
     },
     {
      "nom": "Baker Hughes",
-     "poids": 0.38
+     "poids": 0.36
     },
     {
      "nom": "Halliburton",
-     "poids": 0.21
+     "poids": 0.2
     },
     {
      "nom": "Tenaris",
-     "poids": 0.18
+     "poids": 0.19
     }
    ]
   },
   {
    "secteur": "Énergie",
    "nom": "Uranium",
-   "poids": 0.62,
+   "poids": 0.56,
    "n": 1,
    "valeurs": [
     {
      "nom": "Cameco",
-     "poids": 0.62
+     "poids": 0.56
     }
    ]
   },
   {
    "secteur": "Agriculture",
    "nom": "Papier, bois et forêts",
-   "poids": 10.76,
+   "poids": 11.54,
    "n": 9,
    "valeurs": [
     {
      "nom": "UPM-Kymmene",
-     "poids": 2.78
+     "poids": 2.93
     },
     {
      "nom": "SCA (Svenska Cellulosa)",
-     "poids": 1.55
-    },
-    {
-     "nom": "Stora Enso",
-     "poids": 1.4
+     "poids": 1.52
     },
     {
      "nom": "Suzano",
-     "poids": 1.33
+     "poids": 1.5
+    },
+    {
+     "nom": "Stora Enso",
+     "poids": 1.45
     },
     {
      "nom": "Oji",
-     "poids": 0.99
+     "poids": 1.09
     },
     {
      "nom": "Mondi",
-     "poids": 0.96
+     "poids": 1.07
     },
     {
      "nom": "West Fraser",
-     "poids": 0.81
+     "poids": 0.91
     },
     {
      "nom": "Weyerhaeuser",
-     "poids": 0.69
+     "poids": 0.76
     },
     {
      "nom": "Rayonier",
-     "poids": 0.25
+     "poids": 0.3
     }
    ]
   },
   {
    "secteur": "Agriculture",
    "nom": "Engrais",
-   "poids": 8.28,
+   "poids": 8.65,
    "n": 5,
    "valeurs": [
     {
      "nom": "Nutrien",
-     "poids": 4.92
+     "poids": 5.18
     },
     {
      "nom": "Yara International",
-     "poids": 1.5
+     "poids": 1.48
     },
     {
      "nom": "CF Industries",
-     "poids": 0.89
+     "poids": 0.93
     },
     {
      "nom": "ICL",
-     "poids": 0.7
+     "poids": 0.72
     },
     {
      "nom": "Mosaic",
-     "poids": 0.27
+     "poids": 0.34
     }
    ]
   },
   {
    "secteur": "Agriculture",
    "nom": "Emballage",
-   "poids": 6.38,
+   "poids": 6.99,
    "n": 8,
    "valeurs": [
     {
      "nom": "SIG",
-     "poids": 1.3
-    },
-    {
-     "nom": "Packaging Corp of America",
-     "poids": 1.07
+     "poids": 1.53
     },
     {
      "nom": "Smurfit Westrock",
-     "poids": 1.06
+     "poids": 1.16
+    },
+    {
+     "nom": "Packaging Corp of America",
+     "poids": 1.13
     },
     {
      "nom": "Amcor",
-     "poids": 1.03
+     "poids": 1.07
     },
     {
      "nom": "International Paper",
-     "poids": 0.9
+     "poids": 0.92
     },
     {
      "nom": "Avery Dennison",
-     "poids": 0.66
+     "poids": 0.75
     },
     {
      "nom": "Sonoco Products",
-     "poids": 0.23
+     "poids": 0.25
     },
     {
      "nom": "Graphic Packaging Holding",
-     "poids": 0.12
+     "poids": 0.18
     }
    ]
   },
   {
    "secteur": "Agriculture",
    "nom": "Négoce et transformation",
-   "poids": 4.38,
+   "poids": 4.32,
    "n": 5,
    "valeurs": [
     {
      "nom": "Archer-Daniels-Midland",
-     "poids": 1.74
+     "poids": 1.66
     },
     {
      "nom": "Wilmar International",
-     "poids": 1.32
+     "poids": 1.35
     },
     {
      "nom": "Bunge Global",
-     "poids": 0.62
+     "poids": 0.63
     },
     {
      "nom": "Darling Ingredients",
-     "poids": 0.42
+     "poids": 0.39
     },
     {
      "nom": "Ingredion",
@@ -324,56 +324,56 @@
   {
    "secteur": "Agriculture",
    "nom": "Semences et phyto",
-   "poids": 2.81,
+   "poids": 2.85,
    "n": 4,
    "valeurs": [
     {
      "nom": "Vylor",
-     "poids": 2.28
+     "poids": 2.4
     },
     {
      "nom": "Corteva",
-     "poids": 0.37
+     "poids": 0.28
     },
     {
      "nom": "Scotts Miracle-Gro",
-     "poids": 0.13
+     "poids": 0.14
     },
     {
      "nom": "FMC",
-     "poids": 0.04
+     "poids": 0.03
     }
    ]
   },
   {
    "secteur": "Métaux et mines",
    "nom": "Mines diversifiées et fer",
-   "poids": 10.22,
+   "poids": 9.91,
    "n": 7,
    "valeurs": [
     {
      "nom": "BHP",
-     "poids": 4.48
+     "poids": 4.38
     },
     {
      "nom": "Glencore",
-     "poids": 1.54
+     "poids": 1.46
     },
     {
      "nom": "Anglo American",
-     "poids": 1.36
+     "poids": 1.29
     },
     {
      "nom": "Vale",
-     "poids": 0.93
-    },
-    {
-     "nom": "Rio Tinto",
      "poids": 0.9
     },
     {
+     "nom": "Rio Tinto",
+     "poids": 0.88
+    },
+    {
      "nom": "Teck Resources",
-     "poids": 0.63
+     "poids": 0.61
     },
     {
      "nom": "Fortescue",
@@ -384,35 +384,35 @@
   {
    "secteur": "Métaux et mines",
    "nom": "Or",
-   "poids": 8.73,
+   "poids": 9.54,
    "n": 8,
    "valeurs": [
     {
      "nom": "Newmont",
-     "poids": 2.65
+     "poids": 2.87
     },
     {
      "nom": "Agnico Eagle",
-     "poids": 1.95
+     "poids": 2.21
     },
     {
      "nom": "Barrick",
-     "poids": 1.44
+     "poids": 1.54
     },
     {
      "nom": "AngloGold Ashanti",
-     "poids": 0.79
+     "poids": 0.88
     },
     {
      "nom": "Gold Fields",
-     "poids": 0.68
-    },
-    {
-     "nom": "Northern Star Resources",
-     "poids": 0.59
+     "poids": 0.82
     },
     {
      "nom": "Kinross Gold",
+     "poids": 0.6
+    },
+    {
+     "nom": "Northern Star Resources",
      "poids": 0.56
     },
     {
@@ -424,83 +424,83 @@
   {
    "secteur": "Métaux et mines",
    "nom": "Acier",
-   "poids": 4.21,
+   "poids": 4.34,
    "n": 6,
    "valeurs": [
     {
      "nom": "Nucor",
-     "poids": 1.45
+     "poids": 1.47
     },
     {
      "nom": "Steel Dynamics",
-     "poids": 0.79
+     "poids": 0.76
     },
     {
      "nom": "ArcelorMittal",
-     "poids": 0.59
+     "poids": 0.64
     },
     {
      "nom": "Nippon Steel",
-     "poids": 0.52
+     "poids": 0.58
     },
     {
      "nom": "Reliance",
-     "poids": 0.52
+     "poids": 0.54
     },
     {
      "nom": "POSCO",
-     "poids": 0.34
+     "poids": 0.36
     }
    ]
   },
   {
    "secteur": "Métaux et mines",
    "nom": "Cuivre",
-   "poids": 3.62,
+   "poids": 3.25,
    "n": 5,
    "valeurs": [
     {
      "nom": "Freeport-McMoRan",
-     "poids": 2.09
+     "poids": 1.83
     },
     {
      "nom": "Zijin Mining",
-     "poids": 0.49
+     "poids": 0.47
     },
     {
      "nom": "First Quantum Minerals",
-     "poids": 0.37
+     "poids": 0.32
     },
     {
      "nom": "Southern Copper",
-     "poids": 0.35
+     "poids": 0.32
     },
     {
      "nom": "Antofagasta",
-     "poids": 0.34
+     "poids": 0.31
     }
    ]
   },
   {
    "secteur": "Métaux et mines",
    "nom": "Streaming métaux précieux",
-   "poids": 2.23,
+   "poids": 2.74,
    "n": 2,
    "valeurs": [
     {
      "nom": "Wheaton Precious Metals",
-     "poids": 1.23
+     "poids": 1.49
     },
     {
      "nom": "Franco-Nevada",
-     "poids": 1.01
+     "poids": 1.26
     }
    ]
   },
   {
    "secteur": "Métaux et mines",
    "nom": "Aluminium",
-   "poids": 0.41,
+   "poids": 0.4,
    "n": 2,
    "valeurs": [
     {
@@ -509,7 +509,7 @@
     },
     {
      "nom": "China Hongqiao",
-     "poids": 0.19
+     "poids": 0.18
     }
    ]
   }
@@ -519,60 +519,60 @@
    "nom": "Shell",
    "secteur": "Énergie",
    "sous_secteur": "Pétrolières intégrées",
-   "poids": 5.64
-  },
-  {
-   "nom": "ExxonMobil",
-   "secteur": "Énergie",
-   "sous_secteur": "Pétrolières intégrées",
-   "poids": 5.44
+   "poids": 5.38
   },
   {
    "nom": "Nutrien",
    "secteur": "Agriculture",
    "sous_secteur": "Engrais",
-   "poids": 4.92
+   "poids": 5.18
+  },
+  {
+   "nom": "ExxonMobil",
+   "secteur": "Énergie",
+   "sous_secteur": "Pétrolières intégrées",
+   "poids": 5.03
   },
   {
    "nom": "BHP",
    "secteur": "Métaux et mines",
    "sous_secteur": "Mines diversifiées et fer",
-   "poids": 4.48
+   "poids": 4.38
   },
   {
    "nom": "TotalEnergies",
    "secteur": "Énergie",
    "sous_secteur": "Pétrolières intégrées",
-   "poids": 3.72
+   "poids": 3.63
   },
   {
    "nom": "Chevron",
    "secteur": "Énergie",
    "sous_secteur": "Pétrolières intégrées",
-   "poids": 3.1
+   "poids": 3.02
   },
   {
    "nom": "UPM-Kymmene",
    "secteur": "Agriculture",
    "sous_secteur": "Papier, bois et forêts",
-   "poids": 2.78
+   "poids": 2.93
   },
   {
    "nom": "Newmont",
    "secteur": "Métaux et mines",
    "sous_secteur": "Or",
-   "poids": 2.65
-  },
-  {
-   "nom": "BP",
-   "secteur": "Énergie",
-   "sous_secteur": "Pétrolières intégrées",
-   "poids": 2.46
+   "poids": 2.87
   },
   {
    "nom": "Vylor",
    "secteur": "Agriculture",
    "sous_secteur": "Semences et phyto",
+   "poids": 2.4
+  },
+  {
+   "nom": "BP",
+   "secteur": "Énergie",
+   "sous_secteur": "Pétrolières intégrées",
    "poids": 2.28
   }
  ]
