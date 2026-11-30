@@ -1,6 +1,15 @@
 {
- "maj": "2026-11-25T07:15",
+ "maj": "2026-11-30T07:20",
  "actualites": [
+  {
+   "date": "2026-11-27",
+   "societe": "Glencore",
+   "sous_secteur": "Mines diversifiées et fer",
+   "titre": "L'action Glencore a gagné 4,3 % à Londres le 27 novembre, à 466,15 pence, lors d'un rebond du cuivre et des métaux précieux.",
+   "importance": "moyenne",
+   "source": "Investing.com",
+   "lien": "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-rallying-today-93CH-5053532"
+  },
   {
    "date": "2026-11-24",
    "societe": "Freeport-McMoRan",
