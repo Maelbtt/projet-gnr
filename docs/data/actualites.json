@@ -1,6 +1,15 @@
 {
- "maj": "2026-11-30T07:20",
+ "maj": "2026-12-01T07:40",
  "actualites": [
+  {
+   "date": "2026-11-30",
+   "societe": "Nutrien",
+   "sous_secteur": "Engrais",
+   "titre": "Nutrien vise 1 milliard de dollars de flux de trésorerie disponible supplémentaire d'ici 2029 et au moins 1,5 milliard rendu chaque année aux actionnaires.",
+   "importance": "moyenne",
+   "source": "Business Wire (via FinancialContent)",
+   "lien": "https://www.financialcontent.com/article/bizwire-2026-11-30-nutrien-to-outline-three-year-plan-to-deliver-1-billion-in-free-cash-flow-growth-and-higher-shareholder-returns-at-investor-day"
+  },
   {
    "date": "2026-11-27",
    "societe": "Glencore",
