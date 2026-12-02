@@ -1,6 +1,33 @@
 {
- "maj": "2026-12-01T07:40",
+ "maj": "2026-12-02T07:21",
  "actualites": [
+  {
+   "date": "2026-12-01",
+   "societe": "ExxonMobil",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "ExxonMobil prévoit pour 2027 une production d'environ 5 Mbep/j, 28 à 30 Md$ d'investissements et 20 Md$ de rachats d'actions.",
+   "importance": "moyenne",
+   "source": "ExxonMobil (communiqué)",
+   "lien": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans"
+  },
+  {
+   "date": "2026-12-01",
+   "societe": "Shell",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "Shell a finalisé la cession à TotalEnergies de ses actifs renouvelables terrestres en Italie, aux Pays-Bas, en Espagne et au Royaume-Uni.",
+   "importance": "forte",
+   "source": "Trend",
+   "lien": "https://www.trend.az/world/europe/4252778.html"
+  },
+  {
+   "date": "2026-12-01",
+   "societe": "Vale",
+   "sous_secteur": "Mines diversifiées et fer",
+   "titre": "Vale a actualisé ses prévisions : environ 335 Mt de minerai de fer en 2026, puis 325 à 340 Mt en 2027.",
+   "importance": "moyenne",
+   "source": "SEC (formulaire 6-K de Vale)",
+   "lien": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005426/vale20261201_6k.htm"
+  },
   {
    "date": "2026-11-30",
    "societe": "Nutrien",
