@@ -1,6 +1,24 @@
 {
- "maj": "2026-12-02T07:21",
+ "maj": "2026-12-03T07:14",
  "actualites": [
+  {
+   "date": "2026-12-02",
+   "societe": "TotalEnergies",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "TotalEnergies rachète à l'administrateur judiciaire d'Enerparc environ 2 GW de solaire en service en Allemagne et 5 GW de projets, prix non publié.",
+   "importance": "forte",
+   "source": "Trend & Ticker",
+   "lien": "https://trendandticker.com/news/markets/utilities/2026-12-02/totalenergies-enerparc-german-solar-assets-insolvency"
+  },
+  {
+   "date": "2026-12-02",
+   "societe": "Archer-Daniels-Midland",
+   "sous_secteur": "Négoce et transformation",
+   "titre": "À une conférence Goldman Sachs, la direction d'ADM a indiqué attendre une année 2027 plus solide que 2026, sans chiffrer de prévision.",
+   "importance": "moyenne",
+   "source": "Investing.com",
+   "lien": "https://investing.com/news/transcripts/adm-at-goldman-sachs-industrials-and-materials-conference-growth-plan-93CH-5062223"
+  },
   {
    "date": "2026-12-01",
    "societe": "ExxonMobil",
