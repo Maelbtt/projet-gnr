@@ -1,6 +1,33 @@
 {
- "maj": "2026-12-03T07:14",
+ "maj": "2026-12-04T07:14",
  "actualites": [
+  {
+   "date": "2026-12-03",
+   "societe": "Cenovus Energy",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "Cenovus a finalisé le rachat d'Athabasca Oil pour 4,3 Md$ CA en numéraire et 31,7 millions d'actions Cenovus.",
+   "importance": "forte",
+   "source": "BOE Report",
+   "lien": "https://boereport.com/2026/12/03/cenovus-announces-closing-of-athabasca-oil-acquisition/"
+  },
+  {
+   "date": "2026-12-03",
+   "societe": "BHP",
+   "sous_secteur": "Mines diversifiées et fer",
+   "titre": "BHP et Lundin Mining ont approuvé 8,7 Md$ pour la première phase du projet de cuivre Vicuña en Argentine, production visée fin 2030.",
+   "importance": "moyenne",
+   "source": "International Mining",
+   "lien": "https://im-mining.com/2026/12/03/bhp-lundin-mining-commit-8-7-billion-towards-stage-1-of-vicuna-copper-gold-project/"
+  },
+  {
+   "date": "2026-12-03",
+   "societe": "BP",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "BP dote de 6,1 Md$ en trésorerie une fiducie irrévocable couvrant ses derniers paiements liés à Deepwater Horizon.",
+   "importance": "moyenne",
+   "source": "World Oil",
+   "lien": "https://www.worldoil.com/news/2026/12/3/bp-funds-6-1-billion-trust-to-settle-remaining-deepwater-horizon-liabilities/"
+  },
   {
    "date": "2026-12-02",
    "societe": "TotalEnergies",
