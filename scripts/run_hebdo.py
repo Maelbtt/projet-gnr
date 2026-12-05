@@ -14,7 +14,7 @@ Deux commandes, lancées depuis la racine du projet :
     de toutes les valeurs de l'indice + l'indice .SPGNRUN. Même formule que pour l'optimiseur :
     =RDP.Data(RICs;"TR.PriceClose.date;TR.PriceClose";"SDate=... EDate=... Frq=D Curn=USD RH=IN CH=Fd")
   - dividendes.csv (facultatif) : dividendes détachés dans la semaine, en USD par action :
-    =RDP.Data(RICs;"TR.DivExDate;TR.DivUnadjustedGross(Curn=USD);TR.DivCurr(Curn=USD)";"SDate=... EDate=... RH=IN CH=Fd")
+    =RDP.Data(RICs;"TR.DivExDate;TR.DivUnadjustedGross;TR.DivCurr";"SDate=... EDate=... RH=IN CH=Fd"  (montants en devise locale : convertir en USD))
   - nouveaux_poids.csv : sortie de optimiseur.py pour le rééquilibrage du vendredi.
 
 Règles (voir la méthodologie du site) :

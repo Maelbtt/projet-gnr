@@ -101,7 +101,7 @@ py -3.13 scripts\run_hebdo.py lancer data_brute\portefeuille_20261127.csv data_b
 py -3.13 scripts\run_hebdo.py semaine data_brute\cours_AAAAMMJJ.csv data_brute\indice_secteurs_20261031.csv dividendes=data_brute\dividendes_AAAAMMJJ.csv poids=data_brute\portefeuille_AAAAMMJJ.csv
 ```
 - `dividendes=` (facultatif) : dividendes détachés dans la semaine, en USD par action :
-  `=RDP.Data(RICs;"TR.DivExDate;TR.DivUnadjustedGross(Curn=USD);TR.DivCurr(Curn=USD)";"SDate=... EDate=... RH=IN CH=Fd")`
+  `=RDP.Data(RICs;"TR.DivExDate;TR.DivUnadjustedGross;TR.DivCurr";"SDate=... EDate=... RH=IN CH=Fd"  (montants en devise locale : convertir en USD))`
   (vérifier que la colonne devise affiche bien USD).
 - `poids=` (facultatif) : nouveaux poids de l'optimiseur ; sans lui, pas de rééquilibrage cette semaine.
 
