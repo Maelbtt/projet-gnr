@@ -31,6 +31,26 @@
     </svg>`;
   }
 
+
+  // Attribution de la dernière semaine par secteur (Brinson : allocation + sélection).
+  // L'indice recalculé à partir de ses valeurs ne colle pas exactement à l'indice officiel :
+  // la différence est affichée à part pour que le total retombe sur l'écart publié.
+  function attributionHtml(p) {
+    const s = p.semaine;
+    if (!s || !s.attribution || !s.attribution.length) return "";
+    const pts = (x) => (x > 0 ? "+" : x < 0 ? "−" : "") + nf(Math.abs(100 * x)) + " pt";
+    const lignes = s.attribution.slice().sort((a, b) => (b.allocation + b.selection) - (a.allocation + a.selection));
+    const somme = lignes.reduce((t, a) => t + a.allocation + a.selection, 0);
+    const ecart = p.performances.semaine.ecart, residu = ecart - somme;
+    return `<h3 class="attr-titre">D'où vient l'écart de la semaine (${court(s.du)} - ${court(s.au)})</h3>
+      <table class="perf-table attr"><thead><tr><th>Secteur</th><th class="num">Poids ptf / indice</th><th class="num">Perf. ptf / indice</th><th class="num">Allocation</th><th class="num">Sélection</th><th class="num">Total</th></tr></thead><tbody>
+      ${lignes.map((a) => `<tr><td>${a.secteur}</td><td class="num">${nf(100 * a.poids_portefeuille, 1)} / ${nf(100 * a.poids_indice, 1)} %</td><td class="num">${pct(a.rendement_portefeuille)} / ${pct(a.rendement_indice)}</td><td class="num">${pts(a.allocation)}</td><td class="num">${pts(a.selection)}</td><td class="num"><b>${pts(a.allocation + a.selection)}</b></td></tr>`).join("")}
+      <tr><td colspan="5">Écart entre l'indice recalculé et l'indice officiel</td><td class="num">${pts(residu)}</td></tr>
+      <tr class="attr-total"><td colspan="5"><b>Écart avec l'indice</b></td><td class="num"><b>${pts(ecart)}</b></td></tr>
+      </tbody></table>
+      <p class="note">Allocation : effet d'avoir plus ou moins de poids que l'indice dans un secteur. Sélection : effet des titres choisis à l'intérieur du secteur. Calcul sur les poids du début de semaine, cours hors dividendes. L'indice recalculé utilise les poids du 31/10 ajustés des cours : il ne reproduit pas exactement l'indice officiel, d'où la ligne d'écart.</p>`;
+  }
+
   fetch("data/performance.json")
     .then((r) => { if (!r.ok) throw new Error(); return r.json(); })
     .then((p) => {
@@ -81,6 +101,7 @@
         <table class="perf-table"><thead><tr><th></th><th class="num">Portefeuille</th><th class="num">Indice</th><th class="num">Écart</th></tr></thead><tbody>
         ${lignes.map(([nom, x]) => `<tr><td>${nom}<small>depuis le ${court(x.depuis)}</small></td><td class="num">${pct(x.portefeuille)}</td><td class="num">${pct(x.indice)}</td><td class="num"><b>${pct(x.ecart)}</b></td></tr>`).join("")}
         </tbody></table>
+        ${attributionHtml(p)}
         <p class="note">Valeurs au ${court(p.maj)} ; base 100 au ${court(p.lancement)}, ou au début de la période choisie sur le graphique. ${p.methode}</p>`;
       const box = document.getElementById("perf-graphe");
       const dessiner = () => {
