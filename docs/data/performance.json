@@ -1,33 +1,58 @@
 {
- "maj": "2026-11-27",
+ "maj": "2026-12-04",
  "lancement": "2026-11-27",
- "vl": 100.0,
- "indice": 100.0,
+ "vl": 101.79430785191589,
+ "indice": 101.56424533736325,
  "historique": [
   [
    "2026-11-27",
    100.0,
    100.0
+  ],
+  [
+   "2026-11-30",
+   99.8661,
+   99.888
+  ],
+  [
+   "2026-12-01",
+   100.5672,
+   100.5327
+  ],
+  [
+   "2026-12-02",
+   101.4925,
+   101.2408
+  ],
+  [
+   "2026-12-03",
+   101.6263,
+   101.3729
+  ],
+  [
+   "2026-12-04",
+   101.7943,
+   101.5642
   ]
  ],
  "performances": {
   "semaine": {
    "depuis": "2026-11-27",
-   "portefeuille": 0.0,
-   "indice": 0.0,
-   "ecart": 0.0
+   "portefeuille": 0.017943078519158995,
+   "indice": 0.01564245337363257,
+   "ecart": 0.002300625145526425
   },
   "mois": {
    "depuis": "2026-11-27",
-   "portefeuille": 0.0,
-   "indice": 0.0,
-   "ecart": 0.0
+   "portefeuille": 0.017943078519158995,
+   "indice": 0.01564245337363257,
+   "ecart": 0.002300625145526425
   },
   "lancement": {
    "depuis": "2026-11-27",
-   "portefeuille": 0.0,
-   "indice": 0.0,
-   "ecart": 0.0
+   "portefeuille": 0.017943078519158995,
+   "indice": 0.01564245337363257,
+   "ecart": 0.002300625145526425
   }
  },
  "nb_lignes": 35,
@@ -35,405 +60,441 @@
  "secteurs": [
   {
    "secteur": "Énergie",
-   "poids_portefeuille": 0.36498400000000003,
-   "poids_indice": 0.354900515835559
+   "poids_portefeuille": 0.36693210498647844,
+   "poids_indice": 0.3562101173099133
   },
   {
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.287313,
-   "poids_indice": 0.3014899257604659
+   "poids_portefeuille": 0.2959262251564798,
+   "poids_indice": 0.3100116572567285
   },
   {
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.347703,
-   "poids_indice": 0.3436095584039752
+   "poids_portefeuille": 0.33714166985704186,
+   "poids_indice": 0.33377822543335833
   }
  ],
  "sous_secteurs": [
   {
    "sous_secteur": "Acier",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.033592,
-   "poids_indice": 0.04325003853025985
+   "poids_portefeuille": 0.034653680873910325,
+   "poids_indice": 0.04452412099302381
   },
   {
    "sous_secteur": "Aluminium",
    "secteur": "Métaux et mines",
    "poids_portefeuille": 0.0,
-   "poids_indice": 0.004031286346299208
+   "poids_indice": 0.0038164422574509067
   },
   {
    "sous_secteur": "Cuivre",
    "secteur": "Métaux et mines",
    "poids_portefeuille": 0.0,
-   "poids_indice": 0.03245528218363756
+   "poids_indice": 0.03357200389389889
   },
   {
    "sous_secteur": "Emballage",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.073893,
-   "poids_indice": 0.06987309581421827
+   "poids_portefeuille": 0.07093270288588435,
+   "poids_indice": 0.06729884833382774
   },
   {
    "sous_secteur": "Engrais",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.082302,
-   "poids_indice": 0.08650279502931962
+   "poids_portefeuille": 0.08172982533091487,
+   "poids_indice": 0.08679664985596376
   },
   {
    "sous_secteur": "Exploration-production",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.012617,
-   "poids_indice": 0.061940181416567514
+   "poids_portefeuille": 0.012504490797483125,
+   "poids_indice": 0.06205189227924089
   },
   {
    "sous_secteur": "Mines diversifiées et fer",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.086448,
-   "poids_indice": 0.09900027100669061
+   "poids_portefeuille": 0.08693817683360566,
+   "poids_indice": 0.10086201382013912
   },
   {
    "sous_secteur": "Négoce et transformation",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.105107,
-   "poids_indice": 0.043166516001023905
+   "poids_portefeuille": 0.10260909529299096,
+   "poids_indice": 0.04172176659681419
   },
   {
    "sous_secteur": "Or",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.120392,
-   "poids_indice": 0.09533161433523406
+   "poids_portefeuille": 0.12526766458301056,
+   "poids_indice": 0.09874836893652499
   },
   {
    "sous_secteur": "Papier, bois et forêts",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.06249299999999999,
-   "poids_indice": 0.11559773688224333
+   "poids_portefeuille": 0.058210429885665126,
+   "poids_indice": 0.10979703136225283
   },
   {
    "sous_secteur": "Pétrolières intégrées",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.309297,
-   "poids_indice": 0.25163413225716924
+   "poids_portefeuille": 0.30918731662575566,
+   "poids_indice": 0.2519011620148519
   },
   {
    "sous_secteur": "Raffinage",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.04307,
-   "poids_indice": 0.022675162595718452
+   "poids_portefeuille": 0.04524029756323969,
+   "poids_indice": 0.023632148363311085
   },
   {
    "sous_secteur": "Semences et phyto",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.023908,
-   "poids_indice": 0.028469414677170124
+   "poids_portefeuille": 0.02365961646158657,
+   "poids_indice": 0.02816392928449973
   },
   {
    "sous_secteur": "Services pétroliers",
    "secteur": "Énergie",
    "poids_portefeuille": 0.0,
-   "poids_indice": 0.013047137265246152
+   "poids_indice": 0.01292006482080039
   },
   {
    "sous_secteur": "Streaming métaux précieux",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.046881,
-   "poids_indice": 0.02742143335834462
+   "poids_portefeuille": 0.04906670286595326,
+   "poids_indice": 0.02848870735569076
   },
   {
    "sous_secteur": "Uranium",
    "secteur": "Énergie",
    "poids_portefeuille": 0.0,
-   "poids_indice": 0.005603902300857667
+   "poids_indice": 0.005704849831709043
   }
  ],
- "active_share": 0.44305053047474,
+ "active_share": 0.4415156869754794,
  "positions": [
   {
    "nom": "Shell",
    "sous_secteur": "Pétrolières intégrées",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.07313900000000001,
-   "poids_indice": 0.05387480400259804,
-   "ecart": 0.01926419599740197
+   "poids_portefeuille": 0.07340743932297701,
+   "poids_indice": 0.05434050003342958,
+   "ecart": 0.019066939289547433
   },
   {
    "nom": "Newmont",
    "sous_secteur": "Or",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.052697,
-   "poids_indice": 0.028662405825887586,
-   "ecart": 0.024034594174112415
-  },
-  {
-   "nom": "BP",
-   "sous_secteur": "Pétrolières intégrées",
-   "secteur": "Énergie",
-   "poids_portefeuille": 0.05208599999999999,
-   "poids_indice": 0.022855156300639026,
-   "ecart": 0.029230843699360968
+   "poids_portefeuille": 0.05543020524607067,
+   "poids_indice": 0.030298428693125285,
+   "ecart": 0.025131776552945382
   },
   {
    "nom": "Agnico Eagle",
    "sous_secteur": "Or",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.051293,
-   "poids_indice": 0.022061197137018092,
-   "ecart": 0.029231802862981906
+   "poids_portefeuille": 0.05335169201094138,
+   "poids_indice": 0.023060357864283204,
+   "ecart": 0.030291334146658175
+  },
+  {
+   "nom": "BP",
+   "sous_secteur": "Pétrolières intégrées",
+   "secteur": "Énergie",
+   "poids_portefeuille": 0.05205325618707951,
+   "poids_indice": 0.0229539780251812,
+   "ecart": 0.02909927816189831
   },
   {
    "nom": "TotalEnergies",
    "sous_secteur": "Pétrolières intégrées",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.049786000000000004,
-   "poids_indice": 0.036354905483331416,
-   "ecart": 0.013431094516668587
-  },
-  {
-   "nom": "Archer-Daniels-Midland",
-   "sous_secteur": "Négoce et transformation",
-   "secteur": "Agriculture",
-   "poids_portefeuille": 0.045811000000000004,
-   "poids_indice": 0.016566497215024435,
-   "ecart": 0.02924450278497557
+   "poids_portefeuille": 0.04950291167681741,
+   "poids_indice": 0.036327323366475595,
+   "ecart": 0.013175588310341817
   },
   {
    "nom": "Wheaton Precious Metals",
    "sous_secteur": "Streaming métaux précieux",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.044112,
-   "poids_indice": 0.014863244340788286,
-   "ecart": 0.029248755659211714
+   "poids_portefeuille": 0.04625236733490688,
+   "poids_indice": 0.015661656882999326,
+   "ecart": 0.030590710451907557
   },
   {
-   "nom": "Stora Enso",
-   "sous_secteur": "Papier, bois et forêts",
+   "nom": "Archer-Daniels-Midland",
+   "sous_secteur": "Négoce et transformation",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.043812,
-   "poids_indice": 0.014562572197598144,
-   "ecart": 0.029249427802401855
+   "poids_portefeuille": 0.04380906787957954,
+   "poids_indice": 0.015921053552507156,
+   "ecart": 0.027888014327072386
   },
   {
    "nom": "Nutrien",
    "sous_secteur": "Engrais",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.043727,
-   "poids_indice": 0.05181574230776231,
-   "ecart": -0.008088742307762305
+   "poids_portefeuille": 0.043577917298729105,
+   "poids_indice": 0.05189498402256613,
+   "ecart": -0.008317066723837023
   },
   {
-   "nom": "Smurfit Westrock",
-   "sous_secteur": "Emballage",
+   "nom": "Stora Enso",
+   "sous_secteur": "Papier, bois et forêts",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.040872,
-   "poids_indice": 0.011615564476316812,
-   "ecart": 0.029256435523683184
-  },
-  {
-   "nom": "ExxonMobil",
-   "sous_secteur": "Pétrolières intégrées",
-   "secteur": "Énergie",
-   "poids_portefeuille": 0.040423,
-   "poids_indice": 0.0502988670481326,
-   "ecart": -0.009875867048132599
+   "poids_portefeuille": 0.040917105385837815,
+   "poids_indice": 0.013667742424164553,
+   "ecart": 0.02724936296167326
   },
   {
    "nom": "BHP",
    "sous_secteur": "Mines diversifiées et fer",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.040096999999999994,
-   "poids_indice": 0.043672015121314696,
-   "ecart": -0.003575015121314702
+   "poids_portefeuille": 0.04054082243937681,
+   "poids_indice": 0.04437422452505554,
+   "ecart": -0.0038334020856787276
+  },
+  {
+   "nom": "ExxonMobil",
+   "sous_secteur": "Pétrolières intégrées",
+   "secteur": "Énergie",
+   "poids_portefeuille": 0.04023604437248417,
+   "poids_indice": 0.050314343479333785,
+   "ecart": -0.010078299106849618
+  },
+  {
+   "nom": "Smurfit Westrock",
+   "sous_secteur": "Emballage",
+   "secteur": "Agriculture",
+   "poids_portefeuille": 0.03870540133196697,
+   "poids_indice": 0.011054341465683048,
+   "ecart": 0.027651059866283918
   },
   {
    "nom": "CF Industries",
    "sous_secteur": "Engrais",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.038575,
-   "poids_indice": 0.00931344581883106,
-   "ecart": 0.029261554181168936
+   "poids_portefeuille": 0.038151908032185766,
+   "poids_indice": 0.009256943024107745,
+   "ecart": 0.02889496500807802
   },
   {
    "nom": "Cenovus Energy",
    "sous_secteur": "Pétrolières intégrées",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.036692,
-   "poids_indice": 0.007507613691323677,
-   "ecart": 0.029184386308676327
-  },
-  {
-   "nom": "Repsol",
-   "sous_secteur": "Pétrolières intégrées",
-   "secteur": "Énergie",
-   "poids_portefeuille": 0.030919,
-   "poids_indice": 0.006799358411562829,
-   "ecart": 0.02411964158843717
+   "poids_portefeuille": 0.03698959303259451,
+   "poids_indice": 0.007606011128194918,
+   "ecart": 0.029383581904399592
   },
   {
    "nom": "Valero Energy",
    "sous_secteur": "Raffinage",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.029993,
-   "poids_indice": 0.0073943480146160595,
-   "ecart": 0.02259865198538394
+   "poids_portefeuille": 0.03187860636572249,
+   "poids_indice": 0.007898164536468985,
+   "ecart": 0.023980441829253504
+  },
+  {
+   "nom": "Repsol",
+   "sous_secteur": "Pétrolières intégrées",
+   "secteur": "Énergie",
+   "poids_portefeuille": 0.031029869177881694,
+   "poids_indice": 0.0068575551726186975,
+   "ecart": 0.024172314005262995
   },
   {
    "nom": "Glencore",
    "sous_secteur": "Mines diversifiées et fer",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.029419,
-   "poids_indice": 0.014565262778753236,
-   "ecart": 0.014853737221246765
-  },
-  {
-   "nom": "Bunge Global",
-   "sous_secteur": "Négoce et transformation",
-   "secteur": "Agriculture",
-   "poids_portefeuille": 0.027189,
-   "poids_indice": 0.006285007620792221,
-   "ecart": 0.02090399237920778
+   "poids_portefeuille": 0.029828596340854486,
+   "poids_indice": 0.014841237179063282,
+   "ecart": 0.014987359161791204
   },
   {
    "nom": "Darling Ingredients",
    "sous_secteur": "Négoce et transformation",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.026479,
-   "poids_indice": 0.003936121290481581,
-   "ecart": 0.02254287870951842
+   "poids_portefeuille": 0.026868871523482954,
+   "poids_indice": 0.00401386896193977,
+   "ecart": 0.022855002561543183
+  },
+  {
+   "nom": "Bunge Global",
+   "sous_secteur": "Négoce et transformation",
+   "secteur": "Agriculture",
+   "poids_portefeuille": 0.02659577557770826,
+   "poids_indice": 0.0061783442645452985,
+   "ecart": 0.02041743131316296
   },
   {
    "nom": "Amcor",
    "sous_secteur": "Emballage",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.025703000000000004,
-   "poids_indice": 0.01070729856132646,
-   "ecart": 0.014995701438673544
+   "poids_portefeuille": 0.025150180056526698,
+   "poids_indice": 0.010528925811646574,
+   "ecart": 0.014621254244880123
   },
   {
    "nom": "Vylor",
    "sous_secteur": "Semences et phyto",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.023908,
-   "poids_indice": 0.02396291454326537,
-   "ecart": -5.491454326536985e-05
+   "poids_portefeuille": 0.02365961646158657,
+   "poids_indice": 0.023831477168535422,
+   "ecart": -0.000171860706948853
   },
   {
    "nom": "Chevron",
    "sous_secteur": "Pétrolières intégrées",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.020341,
-   "poids_indice": 0.030170525219226932,
-   "ecart": -0.00982952521922693
+   "poids_portefeuille": 0.01996928525307362,
+   "poids_indice": 0.02976596469258795,
+   "ecart": -0.00979667943951433
   },
   {
    "nom": "Nucor",
    "sous_secteur": "Acier",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.018887,
-   "poids_indice": 0.014686827060590444,
-   "ecart": 0.004200172939409557
+   "poids_portefeuille": 0.019812219271272764,
+   "poids_indice": 0.015482639329789832,
+   "ecart": 0.004329579941482932
   },
   {
    "nom": "Suzano",
    "sous_secteur": "Papier, bois et forêts",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.018681,
-   "poids_indice": 0.015046881655382618,
-   "ecart": 0.003634118344617382
+   "poids_portefeuille": 0.01729332449982731,
+   "poids_indice": 0.013998185558335343,
+   "ecart": 0.0032951389414919673
   },
   {
    "nom": "Vale",
    "sous_secteur": "Mines diversifiées et fer",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.016932,
-   "poids_indice": 0.00904625224450873,
-   "ecart": 0.007885747755491269
+   "poids_portefeuille": 0.016568758053374356,
+   "poids_indice": 0.008896050923833007,
+   "ecart": 0.007672707129541349
   },
   {
    "nom": "ArcelorMittal",
    "sous_secteur": "Acier",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.014705,
-   "poids_indice": 0.006402027671574624,
-   "ecart": 0.008302972328425376
+   "poids_portefeuille": 0.014841461602637565,
+   "poids_indice": 0.006493458382484389,
+   "ecart": 0.008348003220153177
   },
   {
    "nom": "Phillips 66",
    "sous_secteur": "Raffinage",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.013077000000000002,
-   "poids_indice": 0.0073449850591156265,
-   "ecart": 0.005732014940884375
+   "poids_portefeuille": 0.013361691197517197,
+   "poids_indice": 0.007542079287985888,
+   "ecart": 0.005819611909531309
   },
   {
    "nom": "Gold Fields",
    "sous_secteur": "Or",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.010801,
-   "poids_indice": 0.008157692667199066,
-   "ecart": 0.0026433073328009336
+   "poids_portefeuille": 0.010765108126180704,
+   "poids_indice": 0.008170876389601973,
+   "ecart": 0.002594231736578731
   },
   {
    "nom": "Canadian Natural Resources",
    "sous_secteur": "Exploration-production",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.009751,
-   "poids_indice": 0.01955636572552144,
-   "ecart": -0.009805365725521441
+   "poids_portefeuille": 0.009678101271383655,
+   "poids_indice": 0.019506350644966097,
+   "ecart": -0.009828249373582442
   },
   {
    "nom": "Packaging Corp of America",
    "sous_secteur": "Emballage",
    "secteur": "Agriculture",
-   "poids_portefeuille": 0.007318,
-   "poids_indice": 0.01130223761738525,
-   "ecart": -0.00398423761738525
+   "poids_portefeuille": 0.0070771214973906925,
+   "poids_indice": 0.010984380029579107,
+   "ecart": -0.003907258532188414
   },
   {
    "nom": "Suncor",
    "sous_secteur": "Pétrolières intégrées",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.005911,
-   "poids_indice": 0.01570831685467764,
-   "ecart": -0.009797316854677642
-  },
-  {
-   "nom": "Wilmar International",
-   "sous_secteur": "Négoce et transformation",
-   "secteur": "Agriculture",
-   "poids_portefeuille": 0.0056279999999999985,
-   "poids_indice": 0.013448419214699305,
-   "ecart": -0.007820419214699306
+   "poids_portefeuille": 0.005998917602847694,
+   "poids_indice": 0.016020957227580967,
+   "ecart": -0.010022039624733272
   },
   {
    "nom": "Barrick",
    "sous_secteur": "Or",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.005601,
-   "poids_indice": 0.015397286714478155,
-   "ecart": -0.009796286714478155
+   "poids_portefeuille": 0.005720659199817819,
+   "poids_indice": 0.015804165570345013,
+   "ecart": -0.010083506370527195
+  },
+  {
+   "nom": "Wilmar International",
+   "sous_secteur": "Négoce et transformation",
+   "secteur": "Agriculture",
+   "poids_portefeuille": 0.005335380312220213,
+   "poids_indice": 0.012812367942777323,
+   "ecart": -0.00747698763055711
   },
   {
    "nom": "ConocoPhillips",
    "sous_secteur": "Exploration-production",
    "secteur": "Énergie",
-   "poids_portefeuille": 0.002866,
-   "poids_indice": 0.012656279962332232,
-   "ecart": -0.009790279962332232
+   "poids_portefeuille": 0.0028263895260994694,
+   "poids_indice": 0.012543212286011601,
+   "ecart": -0.009716822759912131
   },
   {
    "nom": "Franco-Nevada",
    "sous_secteur": "Streaming métaux précieux",
    "secteur": "Métaux et mines",
-   "poids_portefeuille": 0.0027689999999999998,
-   "poids_indice": 0.012558189017556336,
-   "ecart": -0.009789189017556335
+   "poids_portefeuille": 0.0028143355310463734,
+   "poids_indice": 0.012827050472691434,
+   "ecart": -0.010012714941645061
   }
  ],
  "risque": {
-  "nb_semaines": 0,
+  "nb_semaines": 1,
   "disponible": false
  },
- "semaine": null,
+ "semaine": {
+  "du": "2026-11-27",
+  "au": "2026-12-04",
+  "dividendes_nets_pct": 0.0,
+  "frais_pct": 8.39855427781134e-20,
+  "rotation_pct": 4.199277138905669e-17,
+  "attribution": [
+   {
+    "secteur": "Agriculture",
+    "poids_portefeuille": 0.34774473813227863,
+    "poids_indice": 0.3433283945502807,
+    "rendement_portefeuille": -0.012603646946278895,
+    "rendement_indice": -0.014962570509144317,
+    "allocation": -0.00012447113429427028,
+    "selection": 0.0008203032566426977
+   },
+   {
+    "secteur": "Métaux et mines",
+    "poids_portefeuille": 0.28747507910630843,
+    "poids_indice": 0.301832751733683,
+    "rendement_portefeuille": 0.04839008413064267,
+    "rendement_indice": 0.04067738299761662,
+    "allocation": -0.0003942006441545084,
+    "selection": 0.0022172093683399787
+   },
+   {
+    "secteur": "Énergie",
+    "poids_portefeuille": 0.364780182761413,
+    "poids_indice": 0.3548388537160365,
+    "rendement_portefeuille": 0.024457929326457,
+    "rendement_indice": 0.017137197965934384,
+    "allocation": 3.8925901687527525e-05,
+    "selection": 0.0026704577236386475
+   }
+  ],
+  "reequilibre": true
+ },
  "methode": "Capital fictif de 10 M$ ; dividendes nets d'une retenue forfaitaire de 15 % ; frais de 10 pb par transaction ; exécution au cours de clôture du vendredi. Indice : S&P Global Natural Resources Net TR (USD)."
 }
