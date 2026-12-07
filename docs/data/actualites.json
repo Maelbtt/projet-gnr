@@ -1,6 +1,24 @@
 {
- "maj": "2026-12-04T07:14",
+ "maj": "2026-12-07T07:15",
  "actualites": [
+  {
+   "date": "2026-12-04",
+   "societe": "Valero Energy",
+   "sous_secteur": "Raffinage",
+   "titre": "Valero a finalisé le rachat de l'ancienne raffinerie de LyondellBasell à Houston et prévoit d'y relancer 165 000 b/j d'ici fin 2027.",
+   "importance": "forte",
+   "source": "BIC Magazine",
+   "lien": "https://www.bicmagazine.com/industry/investment-banking/valero-completes-acquisition-lyondellbasell-houston-refinery/"
+  },
+  {
+   "date": "2026-12-04",
+   "societe": "Chevron",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "Chevron prévoit 18,5 à 19,5 Md$ d'investissements en 2027, avec environ 5 Md$ pour le schiste américain, en baisse de 15 %.",
+   "importance": "moyenne",
+   "source": "Rigzone",
+   "lien": "https://rigzone.com/news/chevron_to_raise_overseas_investment_cut_us_shale_spending-04-dec-2026-185242-article"
+  },
   {
    "date": "2026-12-03",
    "societe": "Cenovus Energy",
