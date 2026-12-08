@@ -1,6 +1,33 @@
 {
- "maj": "2026-12-07T07:15",
+ "maj": "2026-12-08T07:19",
  "actualites": [
+  {
+   "date": "2026-12-07",
+   "societe": "Glencore",
+   "sous_secteur": "Mines diversifiées et fer",
+   "titre": "Glencore attend désormais plus de 5,5 Md$ d'EBIT ajusté de négoce en 2026 et vise environ 1 Mt de cuivre en 2028.",
+   "importance": "forte",
+   "source": "6ix (communiqué Glencore)",
+   "lien": "https://6ix.com/news/december-2026-investor-update"
+  },
+  {
+   "date": "2026-12-07",
+   "societe": "Glencore",
+   "sous_secteur": "Mines diversifiées et fer",
+   "titre": "Glencore vise d'ici fin mars 2027 l'annonce de la cession de 40 % de ses actifs en RDC au consortium Orion CMC.",
+   "importance": "moyenne",
+   "source": "The National",
+   "lien": "https://www.thenationalnews.com/business/energy/2026/12/07/glencore-drc-orion-adq/"
+  },
+  {
+   "date": "2026-12-07",
+   "societe": "Bunge Global",
+   "sous_secteur": "Négoce et transformation",
+   "titre": "Bunge prévoit d'arrêter son négoce de sucre dans les prochains mois, après avoir vendu ses deux sucreries au Brésil en novembre.",
+   "importance": "moyenne",
+   "source": "ESM Magazine (Reuters)",
+   "lien": "https://www.esmmagazine.com/supply-chain/bunge-to-wind-down-sugar-trading-327791"
+  },
   {
    "date": "2026-12-04",
    "societe": "Valero Energy",
