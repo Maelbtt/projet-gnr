@@ -1,11 +1,7 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-08",
  "source": "FRED (calendrier des publications)",
  "dates": [
-  {
-   "id": "emploi-us",
-   "date": "2026-12-04"
-  },
   {
    "id": "cpi-us",
    "date": "2026-12-10"
