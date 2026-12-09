@@ -1,6 +1,33 @@
 {
- "maj": "2026-12-08T07:19",
+ "maj": "2026-12-09T07:15",
  "actualites": [
+  {
+   "date": "2026-12-08",
+   "societe": "ExxonMobil",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "Selon le régulateur indonésien SKK Migas, ExxonMobil va se retirer du bloc pétrolier et gazier de Cepu, à Java-Est ; Pertamina s'est dit intéressé.",
+   "importance": "moyenne",
+   "source": "Business Recorder (Reuters)",
+   "lien": "https://www.brecorder.com/news/40452600/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says"
+  },
+  {
+   "date": "2026-12-08",
+   "societe": "Phillips 66",
+   "sous_secteur": "Raffinage",
+   "titre": "Phillips 66 prévoit environ 2,6 Md$ d'investissements en 2027 et augmente de 4 Md$ son programme de rachat d'actions.",
+   "importance": "moyenne",
+   "source": "Finexus",
+   "lien": "https://api.finexus.net/api/news/earnings/134927/html"
+  },
+  {
+   "date": "2026-12-08",
+   "societe": "Glencore",
+   "sous_secteur": "Mines diversifiées et fer",
+   "titre": "Glencore va investir environ 400 M$ CA pour réduire les émissions d'arsenic de sa fonderie de cuivre Horne, au Québec, d'ici septembre 2029.",
+   "importance": "moyenne",
+   "source": "The Northern Miner",
+   "lien": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794"
+  },
   {
    "date": "2026-12-07",
    "societe": "Glencore",
