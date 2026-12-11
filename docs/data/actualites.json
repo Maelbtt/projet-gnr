@@ -1,6 +1,51 @@
 {
- "maj": "2026-12-10T07:45",
+ "maj": "2026-12-11T07:15",
  "actualites": [
+  {
+   "date": "2026-12-10",
+   "societe": "Newmont",
+   "sous_secteur": "Or",
+   "titre": "L'action Newmont a perdu environ 6 % le 10 décembre, lors d'un recul général des producteurs d'or après la hausse de taux de la Fed.",
+   "importance": "moyenne",
+   "source": "Yahoo Finance",
+   "lien": "https://finance.yahoo.com/markets/stocks/articles/newmont-sinks-6-gold-slides-201801189.html"
+  },
+  {
+   "date": "2026-12-10",
+   "societe": "Agnico Eagle",
+   "sous_secteur": "Or",
+   "titre": "Agnico Eagle a cédé environ 7 % en Bourse le 10 décembre, dans un repli marqué de l'ensemble des valeurs aurifères.",
+   "importance": "moyenne",
+   "source": "Yahoo Finance",
+   "lien": "https://finance.yahoo.com/markets/stocks/articles/newmont-sinks-6-gold-slides-201801189.html"
+  },
+  {
+   "date": "2026-12-10",
+   "societe": "Barrick",
+   "sous_secteur": "Or",
+   "titre": "Le titre Barrick a reculé de près de 6 %, à 34,76 $, le 10 décembre, en ligne avec les autres mines d'or.",
+   "importance": "moyenne",
+   "source": "GuruFocus",
+   "lien": "https://www.gurufocus.com/news/9251016/barrick-mining-b-shares-slide-6-in-broad-selloff-as-gold-miners-tumble"
+  },
+  {
+   "date": "2026-12-10",
+   "societe": "Wheaton Precious Metals",
+   "sous_secteur": "Streaming métaux précieux",
+   "titre": "Wheaton Precious Metals a baissé d'environ 5 % le 10 décembre, sans annonce propre à la société.",
+   "importance": "moyenne",
+   "source": "Yahoo Finance",
+   "lien": "https://finance.yahoo.com/markets/stocks/articles/wheaton-precious-metals-sinks-5-170040939.html"
+  },
+  {
+   "date": "2026-12-10",
+   "societe": "Franco-Nevada",
+   "sous_secteur": "Streaming métaux précieux",
+   "titre": "Franco-Nevada a reculé d'environ 5 % le 10 décembre, comme les autres sociétés de streaming et les mines d'or.",
+   "importance": "moyenne",
+   "source": "Yahoo Finance",
+   "lien": "https://finance.yahoo.com/markets/stocks/articles/wheaton-precious-metals-sinks-5-170040939.html"
+  },
   {
    "date": "2026-12-08",
    "societe": "ExxonMobil",
@@ -63,6 +108,15 @@
    "importance": "moyenne",
    "source": "ESM Magazine (Reuters)",
    "lien": "https://www.esmmagazine.com/supply-chain/bunge-to-wind-down-sugar-trading-327791"
+  },
+  {
+   "date": "2026-12-06",
+   "societe": "Barrick",
+   "sous_secteur": "Or",
+   "titre": "Barrick a suspendu toutes les activités du projet Reko Diq au Pakistan après une attaque qui a tué huit personnes, sans date de reprise.",
+   "importance": "forte",
+   "source": "NPR (Associated Press)",
+   "lien": "https://www.kuow.org/npr-news/2026-12-06/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
   },
   {
    "date": "2026-12-04",
