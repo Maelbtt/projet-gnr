@@ -1,11 +1,7 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "source": "FRED (calendrier des publications)",
  "dates": [
-  {
-   "id": "cpi-us",
-   "date": "2026-12-10"
-  },
   {
    "id": "logement-us",
    "date": "2026-12-17"
