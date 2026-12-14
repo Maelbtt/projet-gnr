@@ -1,6 +1,24 @@
 {
- "maj": "2026-12-11T07:15",
+ "maj": "2026-12-14T08:30",
  "actualites": [
+  {
+   "date": "2026-12-13",
+   "societe": "BP",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "BP vend ses actifs britanniques de mer du Nord à Serica Energy pour 2,45 Md$ en numéraire, plus jusqu'à 1,15 Md$ conditionnels.",
+   "importance": "forte",
+   "source": "Splash247",
+   "lien": "https://splash247.com/bp-strikes-3-6bn-deal-to-sell-north-sea-business-to-serica"
+  },
+  {
+   "date": "2026-12-11",
+   "societe": "Phillips 66",
+   "sous_secteur": "Raffinage",
+   "titre": "L'action Phillips 66 a reculé de 5,05 % à 233,60 $ le 11 décembre, sans annonce propre à la société.",
+   "importance": "moyenne",
+   "source": "JKN",
+   "lien": "https://news.jkn.co.kr/editions/english/post/1159546"
+  },
   {
    "date": "2026-12-10",
    "societe": "Newmont",
@@ -45,6 +63,24 @@
    "importance": "moyenne",
    "source": "Yahoo Finance",
    "lien": "https://finance.yahoo.com/markets/stocks/articles/wheaton-precious-metals-sinks-5-170040939.html"
+  },
+  {
+   "date": "2026-12-09",
+   "societe": "Nutrien",
+   "sous_secteur": "Engrais",
+   "titre": "Le Missouri poursuit Nutrien et d'autres producteurs d'engrais devant un tribunal fédéral pour entente présumée sur les prix depuis 2021.",
+   "importance": "moyenne",
+   "source": "DTN",
+   "lien": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/09/missouri-ag-alleges-fertilizer"
+  },
+  {
+   "date": "2026-12-09",
+   "societe": "CF Industries",
+   "sous_secteur": "Engrais",
+   "titre": "CF Industries figure parmi les défendeurs d'une plainte du Missouri pour entente présumée sur les prix de l'azote, du phosphate et de la potasse.",
+   "importance": "moyenne",
+   "source": "DTN",
+   "lien": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/09/missouri-ag-alleges-fertilizer"
   },
   {
    "date": "2026-12-08",
