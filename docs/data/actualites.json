@@ -1,6 +1,15 @@
 {
- "maj": "2026-12-14T08:30",
+ "maj": "2026-12-15T07:14",
  "actualites": [
+  {
+   "date": "2026-12-14",
+   "societe": "Phillips 66",
+   "sous_secteur": "Raffinage",
+   "titre": "Phillips 66 porte son budget d'investissement 2027 à 3,6 Md$, dont 685 M$ pour le projet d'oléoduc Western Gateway.",
+   "importance": "moyenne",
+   "source": "Business Wire (via Stockhouse)",
+   "lien": "https://stockhouse.com/news/press-releases/2026/12/14/phillips-66-increases-capital-budget-to-advance-western-gateway-pipeline-and"
+  },
   {
    "date": "2026-12-13",
    "societe": "BP",
