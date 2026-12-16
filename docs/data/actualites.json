@@ -1,6 +1,24 @@
 {
- "maj": "2026-12-15T07:14",
+ "maj": "2026-12-16T07:15",
  "actualites": [
+  {
+   "date": "2026-12-15",
+   "societe": "BP",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "BP prévoit de reprendre des rachats d'actions d'au moins 2 Md$ par an une fois son endettement ramené à 15-25 %, visé fin 2027.",
+   "importance": "forte",
+   "source": "Reuters (via AOL)",
+   "lien": "https://www.aol.com/articles/bp-flags-return-share-buybacks-123355000.html"
+  },
+  {
+   "date": "2026-12-15",
+   "societe": "Stora Enso",
+   "sous_secteur": "Papier, bois et forêts",
+   "titre": "L'assemblée générale extraordinaire de Stora Enso a approuvé la scission de ses forêts suédoises dans la nouvelle société Bergslagets Skogar.",
+   "importance": "moyenne",
+   "source": "Inderes",
+   "lien": "https://www.inderes.fi/en/releases/resolutions-of-stora-enso-oyjs-extraordinary-general-meeting"
+  },
   {
    "date": "2026-12-14",
    "societe": "Phillips 66",
