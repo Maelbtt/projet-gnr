@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16 05:12 UTC",
+ "maj": "2026-12-16 20:25 UTC",
  "series": [
   {
    "id": "DCOILBRENTEU",
@@ -1403,11 +1403,11 @@
    "lien_avis": "Or : des recours répétés signalent des liquidités rares",
    "decimales": 1,
    "source": "FRED",
-   "date": "2026-12-15",
-   "valeur": 0.0,
+   "date": "2026-12-16",
+   "valeur": 0.001,
    "reference": {
-    "date": "2026-12-08",
-    "valeur": 0.106
+    "date": "2026-12-09",
+    "valeur": 0.009
    },
    "variation_en_points": false,
    "historique": [
@@ -1653,18 +1653,14 @@
    "lien_avis": "Raffinage (+) : retour vers la moyenne 5 ans = signal de réduction",
    "decimales": 1,
    "source": "EIA",
-   "date": "2026-12-04",
-   "valeur": 112.703,
+   "date": "2026-12-11",
+   "valeur": 113.34,
    "reference": {
-    "date": "2026-11-27",
-    "valeur": 106.809
+    "date": "2026-12-04",
+    "valeur": 112.703
    },
    "variation_en_points": false,
    "historique": [
-    [
-     "2025-10-31",
-     111.546
-    ],
     [
      "2025-11-07",
      110.909
@@ -1892,9 +1888,13 @@
     [
      "2026-12-04",
      112.703
+    ],
+    [
+     "2026-12-11",
+     113.34
     ]
    ],
-   "moyenne_5_ans": 119.12
+   "moyenne_5_ans": 118.82
   },
   {
    "id": "WCESTUS1",
@@ -1904,18 +1904,14 @@
    "lien_avis": "Équilibre du marché du brut",
    "decimales": 1,
    "source": "EIA",
-   "date": "2026-12-04",
-   "valeur": 424.555,
+   "date": "2026-12-11",
+   "valeur": 422.481,
    "reference": {
-    "date": "2026-11-27",
-    "valeur": 422.194
+    "date": "2026-12-04",
+    "valeur": 424.555
    },
    "variation_en_points": false,
    "historique": [
-    [
-     "2025-10-31",
-     421.168
-    ],
     [
      "2025-11-07",
      427.581
@@ -2143,9 +2139,13 @@
     [
      "2026-12-04",
      424.555
+    ],
+    [
+     "2026-12-11",
+     422.481
     ]
    ],
-   "moyenne_5_ans": 427.89
+   "moyenne_5_ans": 427.72
   }
  ],
  "anticipations": [
