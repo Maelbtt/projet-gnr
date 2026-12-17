@@ -1,6 +1,15 @@
 {
- "maj": "2026-12-16T07:15",
+ "maj": "2026-12-17T07:20",
  "actualites": [
+  {
+   "date": "2026-12-16",
+   "societe": "TotalEnergies",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "TotalEnergies et Sembcorp Fuels créent une coentreprise à parts égales pour l'avitaillement des navires en GNL à Singapour.",
+   "importance": "moyenne",
+   "source": "MT Newswires (SquawkNews)",
+   "lien": "https://squawknews.com/news/1068370-totalenergies-sembcorp-fuels-launch-joint-venture-for-lng-bunkering-in-singapore"
+  },
   {
    "date": "2026-12-15",
    "societe": "BP",
