@@ -1,11 +1,7 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "source": "FRED (calendrier des publications)",
  "dates": [
-  {
-   "id": "logement-us",
-   "date": "2026-12-17"
-  },
   {
    "id": "logement-us",
    "date": "2026-12-23"
