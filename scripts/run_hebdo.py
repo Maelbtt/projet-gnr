@@ -45,6 +45,7 @@ SORTIE = RACINE / "docs" / "data" / "performance.json"
 CAPITAL = 10_000_000.0
 FRAIS = 0.0010            # 10 points de base par transaction
 SEUIL_ORDRE = 0.005       # zone de tolérance : pas d'ordre si l'écart à la cible d'une ligne détenue est < 0,5 pt
+ECART_TITRE = 0.03        # limite ±3 pts par titre : la zone de tolérance ne peut jamais laisser une ligne au-delà
 RETENUE = 0.15            # retenue à la source forfaitaire sur les dividendes
 INDICE = ".SPGNRUN"
 SEMAINES_MIN_RISQUE = 12  # en dessous, les indicateurs de risque réalisés n'ont pas de sens
@@ -146,7 +147,7 @@ def journal(lignes):
 
 
 # ------------------------------------------------------------------ calculs
-def reequilibrer(actions, cash, w, px, date):
+def reequilibrer(actions, cash, w, px, date, w_b=None):
     """Achète/vend au cours de clôture pour atteindre les poids w ; frais de 10 pb ; cash final ≈ 0."""
     actions = actions.reindex(actions.index.union(w.index), fill_value=0.0)
     manquants = [r for r in actions.index if r not in px.index or pd.isna(px[r])]
@@ -159,6 +160,11 @@ def reequilibrer(actions, cash, w, px, date):
     w = w.reindex(actions.index, fill_value=0.0)
     w_act = actuel / v
     garde = (w > 0) & (w_act > 0) & ((w - w_act).abs() < SEUIL_ORDRE)
+    if w_b is not None:  # une ligne hors limite face à l'indice est toujours ramenée à sa cible
+        hors = (w_act - w_b.reindex(actions.index, fill_value=0.0)).abs() > ECART_TITRE
+        if (garde & hors).any():
+            print("Hors limite de ±3 pts, ramenées à la cible :", list(actions.index[garde & hors]))
+        garde &= ~hors
     if garde.any() and (~garde & (w > 0)).any():
         libre = 1.0 - w_act[garde].sum()
         autres = w[~garde]
@@ -349,7 +355,8 @@ def semaine(f_cours, f_indice, f_div=None, f_poids=None):
     attr = attribution(w_debut, w_b_debut, r_titres, ind.secteur)
     frais, rotation = 0.0, 0.0
     if f_poids:
-        actions, cash, frais, rotation = reequilibrer(actions, cash, lire_poids(f_poids), cours.loc[fin], fin)
+        actions, cash, frais, rotation = reequilibrer(actions, cash, lire_poids(f_poids), cours.loc[fin], fin,
+                                                      w_b=poids_indice_a(ind, cours, fin))
         v = (actions * cours.loc[fin][actions.index]).sum() + cash
         lignes_hist[-1].update({"vl": 100 * v / v0, "valeur_usd": v})
     hist = pd.concat([hist, pd.DataFrame(lignes_hist)], ignore_index=True)
