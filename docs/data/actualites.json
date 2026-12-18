@@ -1,6 +1,42 @@
 {
- "maj": "2026-12-17T07:20",
+ "maj": "2026-12-18T07:14",
  "actualites": [
+  {
+   "date": "2026-12-17",
+   "societe": "Nucor",
+   "sous_secteur": "Acier",
+   "titre": "Nucor prévoit un bénéfice du quatrième trimestre de 6,70 à 6,80 $ par action, contre 5,80 $ au troisième trimestre.",
+   "importance": "forte",
+   "source": "PR Newswire (communiqué Nucor)",
+   "lien": "https://www.prnewswire.com/news-releases/nucor-announces-guidance-for-the-fourth-quarter-of-2026-earnings-302970114.html"
+  },
+  {
+   "date": "2026-12-16",
+   "societe": "ExxonMobil",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "ExxonMobil a signé avec l'Irak des termes préliminaires pour développer le champ de Majnoon, avec un objectif de 970 000 barils par jour.",
+   "importance": "moyenne",
+   "source": "Rigzone",
+   "lien": "https://www.rigzone.com/news/iraq_inks_preliminary_terms_for_major_fields_with_chevron_exxonmobil-17-dec-2026-185335-article/"
+  },
+  {
+   "date": "2026-12-16",
+   "societe": "Chevron",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "Chevron a signé avec l'Irak des termes préliminaires pour les champs de West Qurna 2 et de Nasiriyah, sans détails financiers.",
+   "importance": "moyenne",
+   "source": "Rigzone",
+   "lien": "https://www.rigzone.com/news/iraq_inks_preliminary_terms_for_major_fields_with_chevron_exxonmobil-17-dec-2026-185335-article/"
+  },
+  {
+   "date": "2026-12-16",
+   "societe": "Archer-Daniels-Midland",
+   "sous_secteur": "Négoce et transformation",
+   "titre": "L'action ADM a reculé lors de onze séances consécutives, soit une baisse de 10,4 %, pour clôturer à 60,83 $ le 16 décembre.",
+   "importance": "moyenne",
+   "source": "Trefis",
+   "lien": "https://www.trefis.com/stock/adm/articles/635702/archer-daniels-midland-stock-11-straight-red-days-down-10/2026-12-17"
+  },
   {
    "date": "2026-12-16",
    "societe": "TotalEnergies",
