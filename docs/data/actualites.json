@@ -1,6 +1,51 @@
 {
- "maj": "2026-12-18T07:14",
+ "maj": "2026-12-21T07:22",
  "actualites": [
+  {
+   "date": "2026-12-18",
+   "societe": "Shell",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "Shell a signé la vente de son réseau français d'environ 70 stations-service à DCC Energy ; prix non communiqué, finalisation prévue au premier semestre 2027.",
+   "importance": "forte",
+   "source": "Boursorama",
+   "lien": "https://www.boursorama.com/bourse/actualites/shell-cede-son-reseau-de-70-stations-service-en-france-a-dcc-energy-b8e8d7e56b1b5c8b84f5c6aeebc40945"
+  },
+  {
+   "date": "2026-12-18",
+   "societe": "Wilmar International",
+   "sous_secteur": "Négoce et transformation",
+   "titre": "Wilmar a remis à l'agence environnementale de Singapour les documents demandés au titre de la loi sur la pollution transfrontalière par les fumées.",
+   "importance": "moyenne",
+   "source": "TipRanks",
+   "lien": "https://www.tipranks.com/news/company-announcements/wilmar-submits-outstanding-documents-and-information-to-nea-on-18-december-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "societe": "TotalEnergies",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "TotalEnergies a approuvé l'investissement dans Papua LNG, dont il détient 20 %, et achètera 1,5 Mt de GNL par an pendant quinze ans.",
+   "importance": "moyenne",
+   "source": "TotalEnergies (communiqué)",
+   "lien": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/?lang=eng"
+  },
+  {
+   "date": "2026-12-17",
+   "societe": "ExxonMobil",
+   "sous_secteur": "Pétrolières intégrées",
+   "titre": "ExxonMobil, opérateur avec 34,1 %, et ses partenaires ont approuvé Papua LNG, projet d'environ 14 Md$ dont le démarrage est visé fin 2031.",
+   "importance": "moyenne",
+   "source": "World Oil",
+   "lien": "https://www.worldoil.com/news/2026/12/17/exxonmobil-totalenergies-take-fid-on-14-billion-papua-lng-project/"
+  },
+  {
+   "date": "2026-12-17",
+   "societe": "Suzano",
+   "sous_secteur": "Papier, bois et forêts",
+   "titre": "Suzano fixe son budget d'investissement 2027 à 10 milliards de réaux, contre 11,3 milliards en 2026.",
+   "importance": "moyenne",
+   "source": "The Rio Times",
+   "lien": "https://www.riotimesonline.com/suzano-cuts-2027-investment-to-us1-8-billion/"
+  },
   {
    "date": "2026-12-17",
    "societe": "Nucor",
@@ -315,33 +360,6 @@
    "importance": "moyenne",
    "source": "SEC (formulaire 6-K de Vale)",
    "lien": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005426/vale20261201_6k.htm"
-  },
-  {
-   "date": "2026-11-30",
-   "societe": "Nutrien",
-   "sous_secteur": "Engrais",
-   "titre": "Nutrien vise 1 milliard de dollars de flux de trésorerie disponible supplémentaire d'ici 2029 et au moins 1,5 milliard rendu chaque année aux actionnaires.",
-   "importance": "moyenne",
-   "source": "Business Wire (via FinancialContent)",
-   "lien": "https://www.financialcontent.com/article/bizwire-2026-11-30-nutrien-to-outline-three-year-plan-to-deliver-1-billion-in-free-cash-flow-growth-and-higher-shareholder-returns-at-investor-day"
-  },
-  {
-   "date": "2026-11-27",
-   "societe": "Glencore",
-   "sous_secteur": "Mines diversifiées et fer",
-   "titre": "L'action Glencore a gagné 4,3 % à Londres le 27 novembre, à 466,15 pence, lors d'un rebond du cuivre et des métaux précieux.",
-   "importance": "moyenne",
-   "source": "Investing.com",
-   "lien": "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-rallying-today-93CH-5053532"
-  },
-  {
-   "date": "2026-11-24",
-   "societe": "Freeport-McMoRan",
-   "sous_secteur": "Cuivre",
-   "titre": "L'action Freeport-McMoRan a reculé d'environ 4 % à New York le 24 novembre, dans une séance de baisse du cuivre au LME.",
-   "importance": "moyenne",
-   "source": "The Rio Times",
-   "lien": "https://www.riotimesonline.com/copper-markets-latam-tuesday-november-24-2026/"
   }
  ]
 }
